@@ -1,20 +1,20 @@
 {
-  "name": "yahooquery",
-  "package": "yahooquery",
-  "version": "1.0.0",
-  "title": "مكتبة yahooquery — مكتبة yahooquery للغة APL للغة APL",
-  "description": "مكتبة yahooquery للغة APL. كلمات عربية للغة APL تلف حزمة yahooquery.",
-  "entry": "yahooquery_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yahooquery"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yahooquery"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yahooquery"
+ "name": "yahooquery",
+ "package": "yahooquery",
+ "version": "1.0.0",
+ "title": "مكتبة yahooquery للغة APL",
+ "description": "مكتبة yahooquery للغة APL. كلمات عربية للغة APL تلف حزمة yahooquery.",
+ "entry": "yahooquery_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yahooquery"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yahooquery"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yahooquery"
 }
