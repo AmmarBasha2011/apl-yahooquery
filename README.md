@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة yahooquery للغة APL
 
 مكتبة yahooquery للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yahooquery`.
